@@ -22,4 +22,4 @@ Hi, I'm Gio, and I'm currently a 3rd year student at University of British Colum
   [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/gbernie)
 
   
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Template added from GPRM ( https://gprm.itsvg.in ) -->
